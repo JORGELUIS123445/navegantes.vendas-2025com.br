@@ -1,0 +1,45 @@
+*{
+  text-align: center;
+}
+
+.titulo{
+    text-align: center;
+    color: gold;
+}
+.subtitulo{
+    text-align: center;
+    color: blue;
+}
+.atenção{
+    text-align: center;
+    color: gray;
+}
+body {
+  background-image: url('trabalhador-usando-visao-frontal-da-broca.jpg'); /* ou URL externa */
+  background-size: cover; /* cobre toda a tela */
+  background-position: center; /* centraliza a imagem */
+  background-repeat: no-repeat; /* evita repetição */
+}
+nav{
+    text-align: center;
+    margin: 120px;
+    }
+   
+
+.botão{
+    
+  display: inline-block;
+  background-color: black;
+  color: white;
+  border: 2px solid black;
+  
+  cursor: pointer;
+  font-weight: bold;
+  text-align: center;
+}
+@media (max-width: 600px) {
+  nav {
+    margin: 20px; /* reduzir espaço para caber em telas pequenas */
+  }
+   }
+   

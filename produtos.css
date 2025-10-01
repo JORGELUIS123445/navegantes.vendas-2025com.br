@@ -1,0 +1,82 @@
+.titulo{
+    text-align: center;
+    color: blue;
+}
+.subtitulo{
+    text-align: center;
+    color: black;
+}
+.produto-imagem{
+    width: 260px;
+    
+}
+.imagem{
+    width: 300px;
+}
+nav{
+    text-align: center;
+    margin: 2%;
+}
+.parte{
+    width: 260px;
+   
+}
+.furadeira{
+    width: 297px;
+}
+nav{
+    text-align: center;
+}
+.escrita{
+    text-align: center;
+    color: white;
+    text-decoration: underline;
+  text-decoration-color: black; /* cor da linha */
+  text-decoration-thickness: 2px; /* opcional, grossura da linha */
+}
+.para{
+    text-align: center;
+    color: white;
+     text-decoration: underline;
+  text-decoration-color: black; /* cor da linha */
+  text-decoration-thickness: 2px; /* opcional, grossura da linha */
+}
+
+
+hr{
+   border: none;            /* remove a borda padrão */
+      height: 2px;             /* define a espessura */
+      background-color: black; /
+}
+
+*{
+    background-color: orangered;
+}
+.paragrafo{
+    color: white;
+    text-align: center;
+}
+.contatos{
+    color: blue;
+      padding-left: 900px;
+
+    }
+    @media (max-width: 600px) {
+  .titulo, .subtitulo, .escrita, .para, .paragrafo {
+    font-size: 16px; /* reduzir fontes para celular */
+    padding: 5px;
+  }
+}
+
+    
+
+
+
+  
+
+
+
+ 
+
+    
+
